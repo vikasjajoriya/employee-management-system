@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@grubpac.com",
+      "password": "123",
+      "name": "Vikas Sharma",
+      "role": "admin",
+      "department": "Management"
+    },
+    {
+      "id": "2",
+      "email": "lead@grubpac.com",
+      "password": "123",
+      "name": "Rohan Das",
+      "role": "team_lead",
+      "department": "Engineering"
+    },
+    {
+      "id": "3",
+      "email": "emp@grubpac.com",
+      "password": "123",
+      "name": "Priya Singh",
+      "role": "employee",
+      "department": "Engineering",
+      "reportsTo": "2"
+    }
+  ],
+  "attendance": [],
+  "leaves": [
+    {
+      "id": "e8fa",
+      "userId": "1",
+      "userName": "Vikas Sharma",
+      "type": "Casual Leave",
+      "date": "2026-01-29",
+      "reason": "emergency",
+      "status": "Approved",
+      "appliedOn": "2026-01-20"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "h1",
+      "title": "Republic Day",
+      "date": "2026-01-26",
+      "type": "National"
+    },
+    {
+      "id": "h2",
+      "title": "Holi",
+      "date": "2026-03-25",
+      "type": "Festival"
+    },
+    {
+      "id": "h3",
+      "title": "Ambedkar Jayanti",
+      "date": "2026-04-14",
+      "type": "Restricted"
+    },
+    {
+      "id": "h4",
+      "title": "Independence Day",
+      "date": "2026-08-15",
+      "type": "National"
+    },
+    {
+      "id": "h5",
+      "title": "Gandhi Jayanti",
+      "date": "2026-10-02",
+      "type": "National"
+    },
+    {
+      "id": "h6",
+      "title": "Dussehra",
+      "date": "2026-10-20",
+      "type": "Festival"
+    },
+    {
+      "id": "h7",
+      "title": "Diwali",
+      "date": "2026-11-08",
+      "type": "Festival"
+    },
+    {
+      "id": "h8",
+      "title": "Christmas",
+      "date": "2026-12-25",
+      "type": "Public"
+    }
+  ],
+  "salary": [
+    {
+      "id": "s1",
+      "userId": "3",
+      "month": "January",
+      "year": 2026,
+      "basic": 18000,
+      "hra": 7000,
+      "specialAllowance": 4000,
+      "pf": 1500,
+      "tds": 2000,
+      "totalDays": 31,
+      "presentDays": 26,
+      "leaveDays": 3,
+      "absentDays": 2,
+      "perDaySalary": 1000,
+      "finalSalary": 25500,
+      "disbursedOn": "2026-01-31"
+    }
+  ],
+  "stats": {
+    "totalEmployees": 3,
+    "activeNow": 2,
+    "pendingLeaves": 1,
+    "totalSalaryDisbursed": 29000
+  }
+}
